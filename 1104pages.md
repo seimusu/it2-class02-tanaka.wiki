@@ -14,7 +14,7 @@ index.htmlを
 <！DOCTYPE HTML>
 <HTML>
 <身体>
-<H1>Hello World </ H1>
+<H1>Hello World 
 <P>私はGitHubのページでホストされています。</ p>
 </ BODY>
 </ HTML>
